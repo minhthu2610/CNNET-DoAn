@@ -1,0 +1,13 @@
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.csproj.AssemblyReference.cache
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.FormNhanVien.resources
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.Properties.Resources.resources
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.csproj.GenerateResource.cache
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.csproj.CoreCompileInputs.cache
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\bin\Debug\UI_NhanVien.exe.config
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\bin\Debug\UI_NhanVien.exe
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\bin\Debug\UI_NhanVien.pdb
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\bin\Debug\System.Data.SQLite.dll
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanV.AD787606.Up2Date
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.exe
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.pdb
+D:\CN.NET\DoAnCuoiKy_CNN\UI_NhanVien\UI_NhanVien\obj\Debug\UI_NhanVien.exe.config
